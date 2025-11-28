@@ -1,0 +1,160 @@
+/* Global */
+body {
+    margin: 0;
+    font-family: Poppins, Arial, sans-serif;
+    background: #f4f4f4;
+}
+
+/* Header */
+header {
+    background: #222;
+    color: white;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+}
+
+.menu-btn {
+    display: none;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+/* Hero */
+.hero {
+    text-align: center;
+    padding: 70px 20px;
+    background: linear-gradient(to right, #4b79a1, #283e51);
+    color: white;
+}
+
+.fade-in {
+    animation: fadein 2s ease-in-out;
+}
+
+@keyframes fadein {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.cta-btn {
+    background: #fff;
+    color: #222;
+    padding: 12px 20px;
+    border: none;
+    cursor: pointer;
+    margin-top: 20px;
+    font-size: 16px;
+}
+
+/* Cards */
+.card-container {
+    display: flex;
+    gap: 20px;
+    margin: 40px 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 250px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* Testimonials */
+.testimonial-section {
+    text-align: center;
+    margin: 40px 20px;
+}
+
+.testimonial-slider {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 60%;
+    margin: auto;
+}
+
+/* Team */
+.team-container {
+    display: flex;
+    gap: 20px;
+}
+
+.team-card {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    width: 200px;
+    text-align: center;
+}
+
+/* Skills */
+.skill-bar {
+    margin: 15px 0;
+}
+
+.progress {
+    background: #ddd;
+    height: 10px;
+    border-radius: 5px;
+}
+
+.progress div {
+    height: 10px;
+    background: #4b79a1;
+    border-radius: 5px;
+}
+
+/* Contact form */
+form {
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+}
+
+input, textarea, button {
+    padding: 10px;
+    margin: 10px 0;
+}
+
+/* Responsive */
+@media (max-width: 700px) {
+    nav {
+        display: none;
+        flex-direction: column;
+        background: #333;
+    }
+
+    nav a {
+        padding: 10px;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .card-container, .team-container {
+        flex-direction: column;
+        align-items: center;
+    }
+}

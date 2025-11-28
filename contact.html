@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Interactive Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1 class="logo">portfolio</h1>
+    <nav id="navbar">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+    <div class="menu-btn" onclick="toggleMenu()">☰</div>
+</header>
+
+<section class="content">
+    <h2>Contact Us</h2>
+    <p>Have questions? Send us a message!</p>
+
+    <form id="contactForm" onsubmit="submitForm(event)">
+        <label>Name:</label>
+        <input type="text" id="name" required>
+
+        <label>Email:</label>
+        <input type="email" id="email" required>
+
+        <label>Message:</label>
+        <textarea id="message" required></textarea>
+
+        <button type="submit">Send</button>
+    </form>
+
+    <p id="formResponse" class="hidden"></p>
+</section>
+
+</body>
+</html>

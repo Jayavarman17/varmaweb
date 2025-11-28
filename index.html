@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | Interactive Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1 class="logo">portfolio</h1>
+    <nav id="navbar">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+    <div class="menu-btn" onclick="toggleMenu()">☰</div>
+</header>
+
+<section class="hero">
+    <h2 class="fade-in">Welcome to My Interactive Website</h2>
+    <p class="fade-in">Explore beautiful design, animations, and dynamic features.</p>
+    <button class="cta-btn" onclick="scrollToContent()">Explore More</button>
+</section>
+
+<section class="content" id="home-content">
+    <h2>Our Services</h2>
+
+    <div class="card-container">
+        <div class="card">
+            <h3>Web Development</h3>
+            <p>Building responsive, modern, and dynamic web applications.</p>
+            <button onclick="showCardAlert('Web Development')">Learn More</button>
+        </div>
+
+        <div class="card">
+            <h3>Mobile Apps</h3>
+            <p>Create high-performance Android & iOS applications.</p>
+            <button onclick="showCardAlert('Mobile Apps')">Learn More</button>
+        </div>
+
+        <div class="card">
+            <h3>UI/UX Design</h3>
+            <p>Crafting clean, modern interfaces for better user experience.</p>
+            <button onclick="showCardAlert('UI/UX Design')">Learn More</button>
+        </div>
+    </div>
+</section>
+
+<section class="testimonial-section">
+    <h2>What Our Users Say</h2>
+
+    <div class="testimonial-slider">
+        <p id="testimonial-text">"This website is amazing!"</p>
+        <button onclick="nextTestimonial()">Next</button>
+    </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
